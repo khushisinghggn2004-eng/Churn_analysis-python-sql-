@@ -95,3 +95,6 @@ The project presents its visuals inside the notebook rather than in a separate i
 The analysis shows a 28.57% churn rate, concentrated among Basic plan users, referred customers and customers with escalated complaints.
 - **Timing:** the 6 cancellations fall in 2024, with the most (2) in September.
 - Encoded categories in a meaningful order for the correlation heatmap.
+
+## author :
+github(https://github.com/khushisinghggn2004-eng) linkedin [https://www.linkedin.com/in/khushi-singh-4295b9426/] email[khushisinghggn2004@gmail.com]
